@@ -126,3 +126,14 @@ Vault category: [[Website Project Index]]
 Tags: #category/website
 
 
+
+
+## 2026-12-01 refresh (ChatGPT + Claude review; new items from Pierson's LinkedIn, his choice)
+
+- **Positioning line:** Finance · Applied AI · Business Operations · Elon '27 · open to 2027 roles in Chicago (Pierson's stated 2027 Chicago new-grad search). Closes the `[OPEN]` 2027-headline line above for the short bio.
+- **Elon AI Hub (LinkedIn):** co-hosted a session with IBM — owned attendance growth, promotion and on-site logistics; led a Makers Hub event, idea → AI-generated printable design → 3D print. Helps faculty, staff and students adopt AI tools through guides, workshops and demos. No dates published (LinkedIn gives none).
+- **Pi Sigma Epsilon (LinkedIn post, Nov 2026):** PSE Fall Regional Conference, Charlotte — competed in the UPS Pro-Am Sell-A-Thon, presented on stage in the Whole Person Virtual Care Marketing Challenge; met Rocket, Pella, Mutual of Omaha, Gartner.
+- **Applied AI (LinkedIn post):** seven partner-organization roundtables.
+- **Transfer Ready (teammate's LinkedIn post):** the team talked with 15 business owners, buyers, acquisition experts and mentors over the weekend.
+- **Résumé rules changed:** no headshot; high school and the 2023 Gemini Builds It senior project dropped for space; Screencastify listed first; Castify OS described as "three modules in nine weeks" (no "live" claim, since the third was in beta).
+- `[OPEN]` LinkedIn conflicts with this file — LinkedIn says "North Shore Services" (CEO since Jun 2025, 300+ clients), AI Hub "Administrative Team Lead" since Nov 2024, Student Maintenance through Nov 2025, and has no Screencastify entry. Site and résumé keep this file's versions until Pierson confirms.

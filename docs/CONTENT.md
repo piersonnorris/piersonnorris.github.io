@@ -140,3 +140,4 @@ Tags: #category/website
 
 - **True North team size (Pierson, 2026-12-01):** 11+ (replaces "4+" everywhere).
 - **Phone on résumé (Pierson, 2026-12-01):** (773) 812-1040 added to the public PDF at his request. GPA and honors: none provided, left off.
+- **GPA (Pierson, 2026-12-01):** do not include GPA on the résumé or site. Do not ask again.

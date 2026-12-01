@@ -139,3 +139,4 @@ Tags: #category/website
 - `[OPEN]` LinkedIn conflicts with this file — LinkedIn says "North Shore Services" (CEO since Jun 2025, 300+ clients), AI Hub "Administrative Team Lead" since Nov 2024, Student Maintenance through Nov 2025, and has no Screencastify entry. Site and résumé keep this file's versions until Pierson confirms.
 
 - **True North team size (Pierson, 2026-12-01):** 11+ (replaces "4+" everywhere).
+- **Phone on résumé (Pierson, 2026-12-01):** (773) 812-1040 added to the public PDF at his request. GPA and honors: none provided, left off.

@@ -87,7 +87,7 @@
       title: 'Managers who own the risk',
       domain: 'ops', source: 'truenorth', learned: '2026-04',
       tags: ['structure', 'incentives'],
-      evidence: ['20/5/5/70 split', 'team of 4+'],
+      evidence: ['20/5/5/70 split', 'team of 11+'],
       body: 'True North runs a manager-contractor model: managers are independent contractors who own their crews, their scheduling ' +
         'and their execution risk. Of gross, 20% company / 5% backend / 5% lead fee / 70% manager. Managers sign a scope-and-' +
         'indemnification agreement, and jobs over $500 need a signed client agreement. Ownership of the risk is what makes ' +

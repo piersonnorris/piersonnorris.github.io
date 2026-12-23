@@ -120,6 +120,12 @@ Card — **Portfolio Tracker**: removed 2026-09-15. The tracker moved to its own
 
 **Never on the site:** the spreadsheet ID, any credential. Also off the site: portfolio dollar values, share counts and individual holdings — **everywhere, no exceptions**. The one exception there ever was, the open `/tools/tracker/` page Pierson chose on 2026-09-08, ended on 2026-09-15 when the tracker moved to its own private repo (`stock-trackers`). The figures it published remain in this public repo's git history. Also off the site: Screencastify client names, their internal channel performance figures, and their internal vendor tool names (see §3b); True North client names, addresses, and revenue figures.
 
+## 2026-12-22 positioning: sales first
+
+- Pierson chose "Sales first": business-to-business sales in Chicago, tech sales most of all. Replaces the 2026-12-01 positioning line.
+- Line: B2B sales · Applied AI · Finance · Elon '27 · seeking 2027 tech sales roles in Chicago.
+- Athletics cardio total: 475 mi through Dec 15 (Strava; the earlier 361 had missed early January).
+
 ---
 
 Vault category: [[Website Project Index]]  

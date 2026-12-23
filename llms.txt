@@ -1,8 +1,8 @@
 # Pierson Norris
 
-> Personal site of Pierson Norris (goes by Pierce): Finance student at Elon University (class of 2027), founder of True North Services LLC (Chicago North Shore exterior services), AI intern at Screencastify (Jun–Aug 2026), president of Elon's AI & ET Club. Open to 2027 full-time roles in Chicago (applied AI, business operations, sales, finance). This file is the machine-readable summary; the site's HTML is fully semantic and crawlable.
+> Personal site of Pierson Norris (goes by Pierce): Finance student at Elon University (class of 2027), founder of True North Services LLC (Chicago North Shore exterior services), AI intern at Screencastify (Jun–Aug 2026), president of Elon's AI & ET Club. Seeking 2027 business-to-business sales roles in Chicago, ideally in tech. This file is the machine-readable summary; the site's HTML is fully semantic and crawlable.
 
-This site is actively maintained; last content update 2026-12-01. Content below is kept in sync with the site at each milestone.
+This site is actively maintained; last content update 2026-12-22. Content below is kept in sync with the site at each milestone.
 
 ## Who he is
 

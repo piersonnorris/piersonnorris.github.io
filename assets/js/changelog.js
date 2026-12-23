@@ -5,6 +5,7 @@
   'use strict';
 
   var entries = [
+    { date: 'Dec 22', title: 'Sales up front', detail: 'A sales-first opening, three results, two short case studies, and fresh training miles.' },
     { date: 'Dec 1', title: 'Résumé and home refreshed', detail: 'A cleaner, ATS-friendly one-page résumé, a clear headline and résumé button up top, and new AI Hub and PSE moments.' },
     { date: 'Oct 25', title: 'The homepage got simpler', detail: 'The skyline and homepage jar card are gone, leaving the profile and selected work to lead the page.' },
     { date: 'Oct 25', title: 'Highlights became a filmstrip', detail: 'Six selected moments now sit in a simple swipeable row—no autoplay, just images, titles, and direct links.' },

@@ -120,6 +120,14 @@ Card — **Portfolio Tracker**: removed 2026-09-15. The tracker moved to its own
 
 **Never on the site:** the spreadsheet ID, any credential. Also off the site: portfolio dollar values, share counts and individual holdings — **everywhere, no exceptions**. The one exception there ever was, the open `/tools/tracker/` page Pierson chose on 2026-09-08, ended on 2026-09-15 when the tracker moved to its own private repo (`stock-trackers`). The figures it published remain in this public repo's git history. Also off the site: Screencastify client names, their internal channel performance figures, and their internal vendor tool names (see §3b); True North client names, addresses, and revenue figures.
 
+## 2026-12-22 positioning: sales first
+
+- Pierson chose "Sales first": business-to-business sales in Chicago, tech sales most of all. Replaces the 2026-12-01 positioning line.
+- Line: B2B sales · Applied AI · Finance · Elon '27 · seeking 2027 tech sales roles in Chicago.
+- Athletics cardio total: 475 mi through Dec 15 (Strava; the earlier 361 had missed early January).
+
+- Pierson asked (12/22) for the bio in his own voice and no em dashes anywhere on the site. The home page bio is now the source for the short and long bio; it draws on his 12/22 voice memo (sales, tech sales, head manager last summer, "one job, leave with three"). This overrides the verbatim rule for sections 1 and 2.
+
 ---
 
 Vault category: [[Website Project Index]]  
@@ -141,3 +149,4 @@ Tags: #category/website
 - **True North team size (Pierson, 2026-12-01):** 11+ (replaces "4+" everywhere).
 - **Phone on résumé (Pierson, 2026-12-01):** (773) 812-1040 added to the public PDF at his request. GPA and honors: none provided, left off.
 - **GPA (Pierson, 2026-12-01):** do not include GPA on the résumé or site. Do not ask again.
+- **Experience and outside work (Pierson, 2026-12-22):** asked for the résumé and more of what he has done on the site. The public PDF is now the one-page sales résumé, and the home page has Experience and Outside of work sections using only its facts.

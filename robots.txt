@@ -1,4 +1,4 @@
-# piersonnorris.com — crawlers welcome, AI crawlers explicitly so.
+# piersonnorris.com: crawlers welcome, AI crawlers explicitly so.
 
 # /tools/tracker/ used to be disallowed in every group below. The tracker
 # left this site for its own private repo on 2026-09-15, so the path is a

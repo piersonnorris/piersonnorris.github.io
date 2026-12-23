@@ -427,7 +427,7 @@
     }).join('');
 
     return '' +
-      '<svg class="jar-svg" role="img" ' +
+      '<svg class="jar-svg" role="group" ' +
       'aria-label="A mason jar standing on a shelf at night. ' +
       esc(s.notes) + ' fireflies drift inside it, one for each note in the vault.">' +
 

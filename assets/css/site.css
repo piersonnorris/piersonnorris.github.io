@@ -435,3 +435,17 @@ select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{
 }
 .vaultgraph h3{font-size:16px;margin:0 0 2px}
 .vaultgraph .sub{font:11px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin:0 0 12px}
+
+/* content pages use the full width of a laptop or desktop screen */
+.paged .wrap{max-width:1360px}
+.paged .sitefoot{margin-top:56px}
+@media (max-width:760px){
+  .navlinks a{min-height:40px;display:flex;align-items:center}
+  .navlinks{gap:4px}
+  .navtoggle{width:44px;height:44px}
+}
+/* below wide desktop the changelog pill sits after the page instead of covering it */
+@media (max-width:1439px){
+  .paged .site-changelog{position:static;margin:24px auto;filter:none}
+  .paged .cl-trigger{margin:0 auto;min-height:40px}
+}

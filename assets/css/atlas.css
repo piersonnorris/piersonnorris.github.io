@@ -746,3 +746,6 @@ body.atlas-page{
   .ff{display:none !important}
   .jar[aria-pressed="true"] .fly,.jar .fly{transition:none !important}
 }
+
+/* phones: waves and star names drift past the edge; keep the page from scrolling sideways */
+.shore{overflow-x:clip}

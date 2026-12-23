@@ -149,3 +149,4 @@ Tags: #category/website
 - **True North team size (Pierson, 2026-12-01):** 11+ (replaces "4+" everywhere).
 - **Phone on résumé (Pierson, 2026-12-01):** (773) 812-1040 added to the public PDF at his request. GPA and honors: none provided, left off.
 - **GPA (Pierson, 2026-12-01):** do not include GPA on the résumé or site. Do not ask again.
+- **Experience and outside work (Pierson, 2026-12-22):** asked for the résumé and more of what he has done on the site. The public PDF is now the one-page sales résumé, and the home page has Experience and Outside of work sections using only its facts.

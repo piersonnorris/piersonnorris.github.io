@@ -52,6 +52,21 @@ section[id]{scroll-margin-top:20px}
 .events a{color:var(--ink)}
 .more summary{margin-top:8px;min-height:32px;cursor:pointer;font-size:13.5px;color:var(--acc-hi)}
 
+.jobs,.did{list-style:none;margin:0;padding:0}
+.job{padding:16px 0;border-top:1px solid var(--line)}
+.job .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline}
+.job .head b{font-weight:600}
+.job small{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.job .when{font-size:13px;color:var(--dim);white-space:nowrap}
+.did{margin-top:10px;padding-left:14px;border-left:2px solid var(--line2);font-size:14.5px}
+.did li{padding:4px 0;max-width:70ch}
+.job .shots{max-width:480px}
+.extras{margin:0;font-size:14.5px}
+.extras div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 16px;padding:11px 0;border-top:1px solid var(--line)}
+.extras dt{font-weight:600}
+.extras dd{margin:0;color:var(--mut)}
+.extras a{color:var(--ink)}
+
 .rail-box{border-top:1px solid var(--line);padding:16px 0 6px}
 .shell .rail-box h2{font-size:15px;margin:0 0 8px}
 .rail-box ul{list-style:none;margin:0;padding:0;font-size:14px;color:var(--mut)}
@@ -78,7 +93,7 @@ section[id]{scroll-margin-top:20px}
 }
 @media (max-width:480px){
   .proof{grid-template-columns:minmax(0,1fr)}
-  .events .head,.events .sub li{grid-template-columns:minmax(0,1fr)}
+  .events .head,.events .sub li,.job .head,.extras div{grid-template-columns:minmax(0,1fr)}
 }
 /* tablets and small laptops: profile and extras share the left column */
 @media (min-width:761px){

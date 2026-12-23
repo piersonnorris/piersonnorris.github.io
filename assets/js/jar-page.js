@@ -84,7 +84,7 @@
     '<b>' + g + '</b> ' + (g === 1 ? 'group' : 'groups') + ' · ' +
     '<b>' + s.orphans + '</b> ' + (s.orphans === 1 ? 'orphan' : 'orphans') +
     (jar.capped ? '<br><span class="warn">showing ' + jar.items.length + ' of ' + jar.total +
-      ' — ranked by links</span>' : '');
+      ', ranked by links</span>' : '');
 
   // ----------------------------------------------------------- buttons
 

@@ -52,8 +52,8 @@
       domain: 'ops', source: 'truenorth', learned: '2026-06',
       tags: ['systems', 'process', 'control'],
       evidence: ['3 forms', '1 master sheet'],
-      body: 'Putting the company on a documented operating system meant one path per lead and three mandatory forms behind it — ' +
-        'quote scheduling, quote result and pricing, end-of-job report — all feeding a single master sheet that tracks leads, ' +
+      body: 'Putting the company on a documented operating system meant one path per lead and three mandatory forms behind it, ' +
+        'quote scheduling, quote result and pricing, end-of-job report, all feeding a single master sheet that tracks leads, ' +
         'quotes, closed jobs, scheduling, payments, applicants, referral partners, manager performance, equipment and a weekly ' +
         'scorecard. The rule that makes it stick is a money rule, not a paperwork rule: no form, no distribution. ' +
         'It only works because [[One path per lead]] leaves nowhere else for a job to go, and because [[Managers who own the risk]] ' +
@@ -77,7 +77,7 @@
       domain: 'ops', source: 'truenorth', learned: '2026-05',
       tags: ['training', 'standards'],
       evidence: ['3 services', '6 steps each'],
-      body: 'The head-manager service training covers power washing, paver-sand reapplication and window washing — each written as ' +
+      body: 'The head-manager service training covers power washing, paver-sand reapplication and window washing, each written as ' +
         'a six-step field procedure with its own do’s and don’ts. Pierce’s own takeaway: you can’t inspect your way to a standard ' +
         'you never wrote down. Written standards are also what let [[Managers who own the risk]] run crews without supervision, ' +
         'and what [[From hustle to institution]] is actually made of.'
@@ -125,7 +125,7 @@
       tags: ['sales', 'local-marketing'],
       evidence: ['50+ clients', '+68% growth'],
       body: 'Oasis Exterior Cleaning, founded May 2023 on the Chicago North Shore: power washing and window washing sold with ' +
-        'flyers, Nextdoor posts and door knocking, run with a crew of high-school and college students. First summer — 50+ clients, ' +
+        'flyers, Nextdoor posts and door knocking, run with a crew of high-school and college students. First summer: 50+ clients, ' +
         'five-figure revenue, +68% customer growth from hand-built local marketing. The distribution instinct here is the same one ' +
         '[[Under-concentrated, not under-worked]] later put a number on.'
     },
@@ -147,7 +147,7 @@
       tags: ['marketing', 'distribution', 'diagnosis'],
       evidence: ['76 posts audited', '1 anchor → 8 placements'],
       body: 'A 76-post distribution audit reframed the marketing problem: the team was not producing too little, it was spreading ' +
-        'what it produced too thin. The proposal — a Content Waterfall: one ungated anchor asset repurposed into eight placements, ' +
+        'what it produced too thin. The proposal: a Content Waterfall: one ungated anchor asset repurposed into eight placements, ' +
         'with a single named distribution owner. Same diagnostic habit as [[Find the problem in someone’s actual Tuesday]], ' +
         'pointed at a channel instead of a workflow.'
     },
@@ -157,7 +157,7 @@
       domain: 'sales', source: 'truenorth', learned: '2026-07',
       tags: ['incentives', 'referrals'],
       evidence: ['$10 minimum per client'],
-      body: 'The referral incentive is a $10 minimum per client — paid only once the client is landed and the job is completed. ' +
+      body: 'The referral incentive is a $10 minimum per client, paid only once the client is landed and the job is completed. ' +
         'Paying on the outcome rather than the introduction is the same principle as [[Managers who own the risk]], scaled down ' +
         'to a single payout.'
     },
@@ -170,7 +170,7 @@
       tags: ['unit-economics', 'pricing'],
       evidence: ['$100 job floor', '30%+ margin target'],
       body: 'Documented pricing floors: a $100 minimum job, a 30%-plus manager margin target, and a pricing-floor check before ' +
-        'anything is quoted. A floor written down before the conversation is a different thing from a floor remembered during it — ' +
+        'anything is quoted. A floor written down before the conversation is a different thing from a floor remembered during it, ' +
         'which is why it travels with [[Price face to face]] and is enforced by [[Managers who own the risk]].'
     },
     {
@@ -191,7 +191,7 @@
       evidence: ['5 platforms', 'since 2020'],
       body: 'Self-directed investing since August 2020 across equities, options and crypto on five platforms, with a monthly-tab ' +
         'spreadsheet behind it and a gated dashboard on this site reading from it. No holdings, values or share counts are ever ' +
-        'published — see [[Encrypt in the browser, not on a server]] for how that line is actually enforced in code.'
+        'published, see [[Encrypt in the browser, not on a server]] for how that line is actually enforced in code.'
     },
     {
       id: 'cash-order',
@@ -200,7 +200,7 @@
       tags: ['cash', 'policy'],
       evidence: ['bank → cash → card'],
       body: 'Bank transfer first, cash second, card third, with card fees passed through flat. Revenue lands in the LLC account ' +
-        'and distributions go out biweekly — but only once documentation, disputes and refunds have settled. Which is the money ' +
+        'and distributions go out biweekly, but only once documentation, disputes and refunds have settled. Which is the money ' +
         'half of [[No form, no distribution]].'
     },
 
@@ -213,7 +213,7 @@
       evidence: ['7 workflows', '6 departments', '48 hours'],
       body: 'The method, in Pierce’s own words: find the problem in someone’s actual Tuesday, get sign-off, build it with them, ' +
         'ship it. Don’t start with the tool. One three-round mapping prompt dropped in a shared folder had department leaders map ' +
-        'their own work — trigger, middle, hand-offs, friction, root cause — and returned seven workflows across six departments ' +
+        'their own work, trigger, middle, hand-offs, friction, root cause, and returned seven workflows across six departments ' +
         'in 48 hours, with exactly one meeting added. What came back was [[A person acting as the API]].'
     },
     {
@@ -223,7 +223,7 @@
       tags: ['diagnosis', 'workflow'],
       evidence: ['7 of 7 workflows'],
       body: 'All seven mapped workflows shared one failure: a person acting as the API between systems that don’t talk. ' +
-        'Once that is the diagnosis, the fix stops being "add a tool" and starts being "close the gap" — sometimes with software, ' +
+        'Once that is the diagnosis, the fix stops being "add a tool" and starts being "close the gap", sometimes with software, ' +
         'sometimes with [[Sometimes the fix is a policy]]. Found by [[Find the problem in someone’s actual Tuesday]].'
     },
     {
@@ -233,7 +233,7 @@
       tags: ['method', 'automation'],
       evidence: ['30 min → 5 min', '3 modules live'],
       body: 'Pierce’s takeaway from building Castify OS: AI doesn’t replace the workflow, it removes the part of the workflow ' +
-        'nobody wanted to do. Nine weeks from idea to platform — a Proposal Generator taking deal context in and a client-ready ' +
+        'nobody wanted to do. Nine weeks from idea to platform, a Proposal Generator taking deal context in and a client-ready ' +
         'branded PDF plus editable .docx out (30 minutes to 5 per proposal), an outbound email agent, and a traffic and AI-referral ' +
         'analytics view. See [[Approval-gated by design]] for the line it does not cross.'
     },
@@ -243,7 +243,7 @@
       domain: 'ai', source: 'castify', learned: '2026-07',
       tags: ['automation', 'trust', 'guardrails'],
       evidence: ['never auto-sends'],
-      body: 'The outbound email agent reads pending contacts from a sheet, researches them and drafts into Gmail — and stops there. ' +
+      body: 'The outbound email agent reads pending contacts from a sheet, researches them and drafts into Gmail, and stops there. ' +
         'Approval-gated by design: it never auto-sends. A gate written into the design is worth more than a policy written after an ' +
         'incident, and it is the same instinct behind [[Encrypt in the browser, not on a server]].'
     },
@@ -253,7 +253,7 @@
       domain: 'ai', source: 'castify', learned: '2026-07',
       tags: ['workflow', 'restraint'],
       evidence: ['0 tools built', '1 saved filter'],
-      body: 'The engineering sprint-review fix was a hard-cutoff policy and one saved filter — no tool build at all. ' +
+      body: 'The engineering sprint-review fix was a hard-cutoff policy and one saved filter, no tool build at all. ' +
         'The three shipped fixes together took one afternoon to build, including the finance AR collections one that took a ' +
         '4–8 hour weekly task under 15 minutes. Knowing when not to build is part of [[Find the problem in someone’s actual Tuesday]].'
     },
@@ -267,7 +267,7 @@
       evidence: ['no build step'],
       body: 'This site is hand-written HTML and CSS with no framework and no build step, dark by design and crawlable on purpose. ' +
         'The True North company site is the same idea on Netlify with a custom domain. Nothing here needs a toolchain resurrected ' +
-        'in five years to keep working — which is the same durability argument as [[Spec it first, then let the build be boring]].'
+        'in five years to keep working, which is the same durability argument as [[Spec it first, then let the build be boring]].'
     },
     {
       id: 'encrypt-browser',
@@ -275,10 +275,10 @@
       domain: 'web', source: 'site', learned: '2026-08',
       tags: ['privacy', 'engineering', 'guardrails'],
       evidence: ['5 platforms, 1 toggle'],
-      body: 'The notes vault ships as an encrypted payload and decrypts in the visitor’s own browser behind a PIN — there is ' +
+      body: 'The notes vault ships as an encrypted payload and decrypts in the visitor’s own browser behind a PIN, there is ' +
         'no server to trust and nothing readable in the repo. The portfolio tracker started there too, then in September 2026 ' +
         'went the other way: for a week its figures sat in the page in the clear, with a censor toggle that starred out every ' +
-        'number saying how much was held while leaving market prices legible. That was a different trade, not a stronger one — a ' +
+        'number saying how much was held while leaving market prices legible. That was a different trade, not a stronger one, a ' +
         'toggle is a courtesy to whoever is reading over your shoulder, and View Source is still View Source. Then the tracker left ' +
         'the site for a private repository, where access control does the job the PIN used to. Worth knowing which one you are ' +
         'actually relying on: see [[Track your own money]] and [[Approval-gated by design]].'

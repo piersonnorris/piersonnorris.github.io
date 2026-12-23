@@ -126,6 +126,8 @@ Card — **Portfolio Tracker**: removed 2026-09-15. The tracker moved to its own
 - Line: B2B sales · Applied AI · Finance · Elon '27 · seeking 2027 tech sales roles in Chicago.
 - Athletics cardio total: 475 mi through Dec 15 (Strava; the earlier 361 had missed early January).
 
+- Pierson asked (12/22) for the bio in his own voice and no em dashes anywhere on the site. The home page bio is now the source for the short and long bio; it draws on his 12/22 voice memo (sales, tech sales, head manager last summer, "one job, leave with three"). This overrides the verbatim rule for sections 1 and 2.
+
 ---
 
 Vault category: [[Website Project Index]]  

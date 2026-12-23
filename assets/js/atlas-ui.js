@@ -454,7 +454,7 @@
         ' style="--sc:' + esc(d.color) + ';--sz:' + sz.toFixed(1) + 'px;' +
         '--dur:' + (3.2 + j * 3.4).toFixed(1) + 's;--dl:' + (j * 5).toFixed(1) + 's"' +
         ' aria-pressed="false"' +
-        ' title="' + esc(n.title) + ' — ' + esc(d.label) + ', ' + deg + ' link' + (deg === 1 ? '' : 's') + '">' +
+        ' title="' + esc(n.title) + ': ' + esc(d.label) + ', ' + deg + ' link' + (deg === 1 ? '' : 's') + '">' +
         '<span class="ping" aria-hidden="true"></span>' +
         '<span class="star-glow" aria-hidden="true"></span>' +
         '<span class="star-name">' + esc(n.title) + '</span>' +
@@ -521,7 +521,7 @@
       var count = data.notes.filter(function (n) { return n.domain === d.id; }).length;
       return '<button type="button" class="jar" data-domain="' + esc(d.id) + '"' +
         ' style="--jc:' + esc(d.color) + '" aria-pressed="false"' +
-        ' aria-label="' + esc(d.label) + ' — ' + count + ' notes. Open to light its stars; press again to close.">' +
+        ' title="' + esc(d.label) + ': ' + count + ' notes. Open to light its stars; press again to close.">' +
         jarSVG(count) +
         '<span class="jartag">' + esc(d.label) + '<i>' + count + '</i></span>' +
       '</button>';
@@ -613,7 +613,7 @@
 
   function prettyDate(v) {
     var m = /^(\d{4})-(\d{2})$/.exec(String(v || ''));
-    if (!m) return String(v || '—');
+    if (!m) return String(v || 'n/a');
     var months = ['January', 'February', 'March', 'April', 'May', 'June',
       'July', 'August', 'September', 'October', 'November', 'December'];
     return months[Number(m[2]) - 1] + ' ' + m[1];
@@ -756,8 +756,8 @@
       var items = shown.filter(function (n) { return n.domain === d.id; });
       if (!items.length) return '';
       return '<section class="fngroup">' +
-        '<h3 class="fnhead"><span class="dot" style="background:' + esc(d.color) + ';color:' + esc(d.color) + '"></span>' +
-          esc(d.label) + '<span class="n">' + items.length + '</span></h3>' +
+        '<h2 class="fnhead"><span class="dot" style="background:' + esc(d.color) + ';color:' + esc(d.color) + '"></span>' +
+          esc(d.label) + '<span class="n">' + items.length + '</span></h2>' +
         '<div class="fnlist">' + items.map(function (n) {
           return '<button type="button" class="fnitem' + (n.id === state.noteId ? ' on' : '') +
             '" data-note="' + esc(n.id) + '" style="--dc:' + esc(d.color) + '">' + esc(n.title) + '</button>';

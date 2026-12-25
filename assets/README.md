@@ -16,9 +16,8 @@ Plain CSS and dependency-free vanilla JS. No npm, no bundler. Every module attac
 | `js/notes-ui.js` | `PNNotes` | The mounted notes app (lock screen, list, editor, outlook fields in stock mode) plus an integration API — `upsertNote`, position journals, calendar/board persistence, `openTicker`, `openNoteById` — that only the portfolio tracker used. The tracker keeps its own copy in the private `stock-trackers` repo, so stock mode is dormant here. A **Graph** toolbar button swaps the main pane for `PNGraphify` when it is loaded; `renderAll()` always leaves that view (it means “show me a note”), while `refresh()` redraws in place. |
 | `js/calendar.js` | `PNCalendar` | Date math, event normalization, `.ics` generation. On this site only `/island/`'s tide chart uses it. Storage-agnostic on purpose. |
 | `js/taskboard.js` | `PNTaskboard` | Project-board columns, normalize/metrics/move, and `seed()` — **seed mirrors `docs/ROADMAP.md`; keep them in sync.** |
-| `js/nightfall.js` | `PNNightfall` | The home hero's evening: press the Firefly Jar under the Lake Michigan photo and the light drains from the sky, night and the stars come on, the fireflies leave the jar, and the page hands over to `/jar/#open`. `frame(t, layout)` is pure and unit-tested (`nightfall.test.js`); `mount()` is the DOM half. Needs `js/atlas-flight.js` (`PNFlight.pointAt`) loaded first, so the fireflies fly the Atlas's path. `?nightfall-t=<ms>` freezes any moment for checking. |
 
-Tests live in `tools/tests/*.test.js` (plain Node, no test framework): `atlas-links`, `calendar`, `markdown`, `notes-graph` (graph model + `tools/obsidian-sync.js`), `taskboard`, `vault-groups` and `vault-publish`. The chart and build-seam tests left with the tracker.
+Tests live in `tools/tests/*.test.js` (plain Node, no test framework): `atlas-links`, `calendar`, `markdown`, `notes-graph` (graph model + `tools/obsidian-sync.js`), `taskboard`, `resume-page` and `vault-publish`. The chart and build-seam tests left with the tracker.
 
 ## Image credits
 

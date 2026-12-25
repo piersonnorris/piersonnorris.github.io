@@ -57,6 +57,9 @@ function pngSize(rel) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
 }
 
+/* Old addresses that only send people on. Not in the sitemap, no nav. */
+const SIGNPOSTS = { 'jar/index.html': '/resume/' };
+
 const failures = [];
 function check(label, fn) {
   try { fn(); } catch (err) { failures.push(`${label}\n    ${err.message.split('\n')[0]}`); }
@@ -72,7 +75,8 @@ const sitemapPaths = locs.map((loc) => loc.replace(SITE, '') || '/');
    except the 404 and anything under tools/ or a scratch concepts route. */
 const publicPages = [...publishable]
   .filter((p) => /^([^/]+\/)?index\.html$/.test(p))
-  .filter((p) => !/^(tools|vault|notes)\//.test(p));
+  .filter((p) => !/^(tools|vault|notes)\//.test(p))
+  .filter((p) => !SIGNPOSTS[p]);
 
 check('every sitemap <loc> is a publishable page', () => {
   for (const p of sitemapPaths) {
@@ -119,6 +123,16 @@ for (const urlPath of sitemapPaths) {
     assert.equal(meta(html, 'og:image:height'), '630');
     assert.ok(meta(html, 'og:image:alt'), 'missing og:image:alt');
     assert.equal(meta(html, 'twitter:image'), img);
+  });
+}
+
+for (const [file, to] of Object.entries(SIGNPOSTS)) {
+  check(`${file} sends people to ${to}`, () => {
+    const html = read(file);
+    assert.ok(html.includes(`<meta http-equiv="refresh" content="0; url=${to}">`), 'no redirect');
+    assert.ok(html.includes(`href="${to}"`), 'no link for browsers that do not follow it');
+    assert.equal(attr(html, /<link\s+rel="canonical"\s+href="([^"]+)"/), SITE + to);
+    assert.ok(publishable.has(fileFor(to)), `${to} would 404`);
   });
 }
 

@@ -16,7 +16,7 @@ This site is actively maintained; last content update 2026-12-22. Content below 
 
 Live now:
 - /: profile with headshot and elevator pitch, links, and events grouped by organization (with photos from the Oct 13 Applied AI event)
-- /jar/: Firefly Jar: Pierson Norris's Obsidian notes as fireflies in a mason jar. One firefly per note; bigger and brighter means more linked. Lift the lid, then press a firefly to read it.
+- /resume/: Experience, education, leadership and skills.
 - /atlas/: knowledge atlas read as a night sky: what Pierson Norris has learned running True North Services LLC, interning at Screencastify, investing since 2020, and building his own tools. One star per note, one jar per domain, and a telescope that draws the links between them. Curated public data (assets/js/atlas-data.js) traced to docs/CONTENT.md; it is not the private vault and carries no client names, portfolio values or former-employer figures.
 - /athletics/: a public snapshot of how athletics and training fit into Pierson Norris's life, with aggregate workout data from 2023–2026 (Hevy export plus a 2026 year-to-date sync and Strava cardio total; yearly totals only, no individual workouts).
 

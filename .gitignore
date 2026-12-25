@@ -27,6 +27,8 @@
 !/atlas/index.html
 !/jar/
 !/jar/index.html
+!/resume/
+!/resume/index.html
 !/vault/
 !/vault/index.html
 !/notes/
@@ -56,6 +58,8 @@
 !/tools/resume/resume.html
 !/tools/resume/build.ps1
 /docs/STOCK_UPDATE_PROMPT.md
+# The Firefly Jar's note bundle came off the site on 2026-12-25; tools/obsidian-sync.js --public can still write it here.
+/assets/data/vault-public.js
 # Machine-local: this computer's Codex safety hooks (the app writes it)
 .codex/hooks.json
 # Machine-local: which Sable install this machine's hooks use (the app writes it at launch)

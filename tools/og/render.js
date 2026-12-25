@@ -8,7 +8,7 @@
    dependency: Chrome is already installed, and that is the whole toolchain.
 
      node tools/og/render.js            every card
-     node tools/og/render.js jar atlas  just those
+     node tools/og/render.js resume atlas  just those
 
    Each PNG is checked for the exact 1200x630 size before the script calls it
    done; tools/tests/site-meta.test.js checks the same thing on every run.
@@ -24,7 +24,7 @@ const { pathToFileURL } = require('node:url');
 const ROOT = path.join(__dirname, '..', '..');
 const TEMPLATE = path.join(__dirname, 'card.html');
 const OUT = path.join(ROOT, 'assets', 'img', 'og');
-const PAGES = ['home', 'jar', 'atlas', 'athletics'];
+const PAGES = ['home', 'resume', 'atlas', 'athletics'];
 const WIDTH = 1200;
 const HEIGHT = 630;
 

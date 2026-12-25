@@ -5,6 +5,7 @@
   'use strict';
 
   var entries = [
+    { date: 'Dec 25', title: 'Résumé gets its own page', detail: 'The résumé now has its own page, in place of the Firefly Jar.' },
     { date: 'Dec 22', title: 'Sales up front', detail: 'A new sales-first layout, a bio in my own words, work experience, a newer résumé and fresh training miles.' },
     { date: 'Dec 1', title: 'Résumé and home refreshed', detail: 'A cleaner, ATS-friendly one-page résumé, a clear headline and résumé button up top, and new AI Hub and PSE moments.' },
     { date: 'Oct 25', title: 'The homepage got simpler', detail: 'The skyline and homepage jar card are gone, leaving the profile and selected work to lead the page.' },

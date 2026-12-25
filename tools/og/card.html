@@ -88,12 +88,12 @@
         path: '',
         art: 'star'
       },
-      jar: {
-        eyebrow: 'Firefly Jar',
-        title: 'My notes, as fireflies.',
-        sub: 'My notes as fireflies in a jar. Lift the lid and let them out.',
-        path: 'jar/',
-        art: 'jar'
+      resume: {
+        eyebrow: 'Résumé',
+        title: 'Pierson Norris<span class="dot">.</span>',
+        sub: 'Founder who sold door to door at 18, closed jobs on site, and built AI tools that cut proposal time from 30 minutes to 5.',
+        path: 'resume/',
+        art: 'page'
       },
       atlas: {
         eyebrow: 'Atlas',
@@ -154,26 +154,14 @@
         }
       },
 
-      /* A mason jar with fireflies inside, the same silhouette as home's. */
-      jar: function () {
-        var defs = el('defs', {});
-        var g = el('radialGradient', { id: 'ff' }, defs);
-        el('stop', { offset: '0', 'stop-color': '#f7e27a', 'stop-opacity': '1' }, g);
-        el('stop', { offset: '.35', 'stop-color': '#e8c547', 'stop-opacity': '.55' }, g);
-        el('stop', { offset: '1', 'stop-color': '#e8c547', 'stop-opacity': '0' }, g);
-        el('rect', { x: 110, y: 20, width: 130, height: 34, rx: 7, fill: '#a87f48' });
-        el('path', {
-          d: 'M122 54h106v16c26 14 40 38 40 66v186c0 18-14 32-32 32H114c-18 0-32-14-32-32V136c0-28 14-52 40-66z',
-          fill: '#0a1024', stroke: 'rgba(226,244,253,.55)', 'stroke-width': 3
+      /* A sheet of paper with lines on it. */
+      page: function () {
+        el('rect', { x: 70, y: 30, width: 220, height: 290, rx: 12, fill: '#151b23', stroke: '#2e3947', 'stroke-width': 3 });
+        el('rect', { x: 98, y: 62, width: 104, height: 14, rx: 7, fill: '#e9edf3' });
+        [96, 132, 150, 168, 204, 222, 240, 276].forEach(function (y, i) {
+          var head = i === 0 || i === 1 || i === 4 || i === 7;
+          el('rect', { x: 98, y: y, width: head ? 72 : 160 - (i % 3) * 18, height: 8, rx: 4, fill: head ? '#5FAE5A' : '#8b95a5', opacity: head ? 1 : .6 });
         });
-        /* Jittered grid, so the swarm fills the glass instead of bunching. */
-        var r = rng(11);
-        for (var i = 0; i < 16; i++) {
-          var col = i % 4, row = Math.floor(i / 4);
-          var x = 108 + col * 40 + r() * 26, y = 118 + row * 54 + r() * 38, s = 5 + r() * 9;
-          el('circle', { cx: x, cy: y, r: s * 2.4, fill: 'url(#ff)', opacity: .8 });
-          el('circle', { cx: x, cy: y, r: s * .35, fill: '#fff7c9' });
-        }
       },
 
       /* A constellation: stars joined by the links between lessons. */
